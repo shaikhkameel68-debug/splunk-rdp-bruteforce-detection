@@ -164,9 +164,3 @@ splunk-rdp-bruteforce-detection/
 
 ---
 
-## Author
-
-**Kameel Jamir Shaikh**  
-* [LinkedIn](https://www.linkedin.com/in/kameel-shaikh-955203385/)  
-* [GitHub](https://github.com/shaikhkameel68-debug)  
-* [TryHackMe](https://tryhackme.com/p/shaikhkameel68)
